@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.78%",
     "uptimeYear": "99.78%",
-    "time": 227,
-    "timeDay": 160,
-    "timeWeek": 253,
-    "timeMonth": 227,
-    "timeYear": 227,
+    "time": 226,
+    "timeDay": 190,
+    "timeWeek": 243,
+    "timeMonth": 228,
+    "timeYear": 226,
     "dailyMinutesDown": {
       "2026-11-18": 97
     }
@@ -25,16 +25,16 @@
     "icon": "https://txtcraft.ca/favicon.ico",
     "slug": "txt-craft-marketing-and-web-builder",
     "status": "up",
-    "uptime": "99.78%",
+    "uptime": "99.79%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.78%",
-    "uptimeYear": "99.78%",
-    "time": 171,
-    "timeDay": 129,
-    "timeWeek": 208,
-    "timeMonth": 169,
-    "timeYear": 171,
+    "uptimeYear": "99.79%",
+    "time": 170,
+    "timeDay": 141,
+    "timeWeek": 197,
+    "timeMonth": 170,
+    "timeYear": 170,
     "dailyMinutesDown": {
       "2026-11-18": 97
     }
@@ -45,16 +45,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/solvedthings.txtcraft.ca.ico",
     "slug": "tenant-wildcard-routing-txtcraft-ca",
     "status": "up",
-    "uptime": "99.78%",
+    "uptime": "99.79%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.78%",
-    "uptimeYear": "99.78%",
-    "time": 221,
-    "timeDay": 164,
-    "timeWeek": 247,
-    "timeMonth": 221,
-    "timeYear": 221,
+    "uptimeYear": "99.79%",
+    "time": 220,
+    "timeDay": 194,
+    "timeWeek": 237,
+    "timeMonth": 222,
+    "timeYear": 220,
     "dailyMinutesDown": {
       "2026-11-18": 97
     }
@@ -70,11 +70,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 185,
-    "timeDay": 115,
-    "timeWeek": 180,
-    "timeMonth": 183,
-    "timeYear": 185,
+    "time": 186,
+    "timeDay": 199,
+    "timeWeek": 174,
+    "timeMonth": 187,
+    "timeYear": 186,
     "dailyMinutesDown": {}
   }
 ]
